@@ -4,7 +4,6 @@
 
 **AI Agent · LLM · Academic Tools**
 
-<a href="https://roxyxu151.github.io/"><strong>个人网站 / Website</strong></a> ·
 <a href="https://roxyxu151.github.io/roxy-notes/"><strong>学习笔记 / Notes</strong></a> ·
 <a href="https://github.com/RoxyXu151/daily-log"><strong>Daily Log</strong></a>
 
@@ -23,14 +22,12 @@
 
 ---
 
-## 🔨 正在维护 · Building & Featured
+## 🔨 正在维护 · Building
 
-| 项目 / Project | 说明 / Description |
-| :--- | :--- |
-| [**roxy-notes**](https://github.com/RoxyXu151/roxy-notes) | 基于 Obsidian + Quartz 的公开学习笔记站，记录 NLP / LLM 与 Agent 笔记（[在线阅读](https://roxyxu151.github.io/roxy-notes/)） |
-| [**daily-log**](https://github.com/RoxyXu151/daily-log) | 个人 AI 日志系统：将散落一天的真实活动证据，凝练成可追溯的三时段日记 |
-| [**thesis-web-crawler**](https://github.com/RoxyXu151/thesis-web-crawler) | 学术论文元数据自动采集爬虫集合（标题、作者、摘要、DOI、引用数） |
-| [**slidev-theme-ucas**](https://github.com/RoxyXu151/slidev-theme-ucas) / [**bit**](https://github.com/RoxyXu151/slidev-theme-bit) | 高校 Slidev 多风格学术答辩主题 · Markdown + Vue + AI authoring skill |
+| 项目 / Project | 技术栈 / Tech Stack | 说明 / Description |
+| :--- | :--- | :--- |
+| [**roxy-notes**](https://github.com/RoxyXu151/roxy-notes) | `Obsidian` `Quartz` `GitHub Actions` | 公开学习笔记站，记录 NLP / LLM 与 Agent 笔记（[在线阅读](https://roxyxu151.github.io/roxy-notes/)） |
+| [**daily-log**](https://github.com/RoxyXu151/daily-log) | `Go` `SQLite` `HTML/CSS/JS` `LLM` | 纯 Go 本地优先个人 AI 日志工作台：汇集跨工具活动证据，凝练为可追溯的三时段日记（[在线展示](https://roxyxu151.github.io/daily-log/)） |
 
 ---
 
