@@ -26,8 +26,8 @@
 
 | 项目 / Project | 技术栈 / Tech Stack | 说明 / Description |
 | :--- | :--- | :--- |
-| [**roxy-notes**](https://github.com/RoxyXu151/roxy-notes) | `Obsidian` `Quartz` `GitHub Actions` | 公开学习笔记站，记录 NLP / LLM 与 Agent 笔记（[在线阅读](https://roxyxu151.github.io/roxy-notes/)） |
-| [**daily-log**](https://github.com/RoxyXu151/daily-log) | `Go` `MyGo` `SQLite` `LLM` | 纯 Go 本地优先个人 AI 日志工作台：汇集跨工具活动证据，凝练为可追溯的三时段日记（[在线展示](https://roxyxu151.github.io/daily-log/)） |
+| [**roxy-notes**](https://github.com/RoxyXu151/roxy-notes) | ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white) ![Quartz](https://img.shields.io/badge/Quartz-284B63?style=flat-square&logo=markdown&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) | 公开学习笔记站，记录 NLP / LLM 与 Agent 笔记（[在线阅读](https://roxyxu151.github.io/roxy-notes/)） |
+| [**daily-log**](https://github.com/RoxyXu151/daily-log) | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![MyGo](https://img.shields.io/badge/MyGo-007D9C?style=flat-square&logo=go&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![LLM](https://img.shields.io/badge/LLM-6366F1?style=flat-square&logo=probot&logoColor=white) | 纯 Go 本地优先个人 AI 日志工作台：汇集跨工具活动证据，凝练为可追溯的三时段日记（[在线展示](https://roxyxu151.github.io/daily-log/)） |
 
 ---
 
